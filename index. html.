@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Mirae ❤️</title>
+<style>
+body {
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 30px 15px;
+  color: #713b4a;
+}
+.container {
+  background: white;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px 22px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #0002;
+}
+h1 { color: #e75480; }
+p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+.heart {
+  font-size: 45px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="heart">❤️</div>
+  <h1>For My Mirae</h1>
+  <h3>To my favorite person 💗</h3>
+
+  <p>
+    Hi, love!
+  </p>
+
+  <p>
+    I just want you to know how thankful I am
+    na dumating ka sa buhay ko. You're someone
+    special to me, and I never want you to
+    forget how much you mean to me.
+  </p>
+
+  <p>
+    I'm sorry for the times na nasasaktan kita.
+    I know hindi ako perfect, pero I promise
+    na patuloy akong matututo at magbabago.
+  </p>
+
+  <p>
+    I want to make more memories with you,
+    laugh with you, grow with you, and love
+    you even on the hardest days.
+  </p>
+
+  <p>
+    Thank you for staying, for loving me,
+    and for being my Mirae.
+  </p>
+
+  <h2>I love you always! ❤️</h2>
+  <p>Forever yours. 💕</p>
+</div>
+</body>
+</html>
